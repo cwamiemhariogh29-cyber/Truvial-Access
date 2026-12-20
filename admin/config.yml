@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: cwamiemhariogh29-cyber/Trivial-Access   # change this
+  repo: cwamiemhariogh29-cyber/Truvial-Access   # change this
   branch: main
 media_folder: images
 public_folder: /images
