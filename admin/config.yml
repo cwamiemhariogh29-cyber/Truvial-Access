@@ -1,0 +1,21 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME   # change this
+  branch: main
+media_folder: images
+public_folder: /images
+collections:
+  - name: settings
+    label: Site settings
+    files:
+      - name: site
+        label: Homepage text and rates
+        file: content/site.json
+        fields:
+          - { name: brand, label: Brand name, widget: string }
+          - { name: hero_title, label: Headline, widget: string }
+          - { name: hero_text, label: Intro text, widget: text }
+          - { name: savings_apy, label: Savings APY, widget: string }
+          - { name: checking_fee, label: Checking monthly fee, widget: string }
+          - { name: loan_apr, label: Loan starting APR, widget: string }
+          
