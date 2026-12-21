@@ -12,7 +12,7 @@
   <div class="nav">
     <a class="logo" href="index.html">
       <svg class="mark" viewBox="0 0 26 26" fill="none"><path d="M13 2 L24 8 V18 L13 24 L2 18 V8 Z" stroke="currentColor" stroke-width="1.4"/><path d="M13 2 V24 M2 8 L24 18 M24 8 L2 18" stroke="currentColor" stroke-width="1"/></svg>
-      Truvial Access
+      <span data-key="brand">Truvial Access</span>
     </a>
     <nav class="navlinks">
       <a href="index.html#products">Personal</a>
@@ -28,14 +28,14 @@
   </div>
 </header>
 
-<div class="page-title"><h1>Support</h1><p>A licensed banker answers within two minutes, seven days a week.</p></div>
+<div class="page-title"><h1>Support</h1><p data-key="support_intro">A licensed banker answers within two minutes, seven days a week.</p></div>
 <section><div class="page">
 <div class="list">
-  <div><h3>Call us</h3><p>1-800-555-0100</p></div>
-  <div><h3>Report fraud</h3><p>Call 1-800-555-0199 any time, day or night.</p></div>
+  <div><h3>Call us</h3><p data-key="support_phone">1-800-555-0100</p></div>
+  <div><h3>Report fraud</h3><p data-key="fraud_text">Call 1-800-555-0199 any time, day or night.</p></div>
 </div>
 <form class="form" style="margin-top:40px" action="#" onsubmit="event.preventDefault();alert('Demo only: connect this form to your support backend.')">
-  <label>Email<input type="Truvial.access@accountant.com" required></label>
+  <label>Email<input type="email" required></label>
   <label>How can we help?<textarea rows="4" required></textarea></label>
   <button class="btn btn-solid" type="submit">Send message</button>
 </form>
@@ -43,9 +43,10 @@
 
 <footer>
   <div class="foot-inner">
-    <span>© 2026 Truvial Access Bank. Member FDIC. Equal Housing Lender.</span>
+    <span>© 2026 <span data-key="brand">Truvial Access</span>. <span data-key="footer_note">Member FDIC. Equal Housing Lender.</span></span>
     <span><a href="#">Privacy</a> · <a href="index.html#trust">Security</a> · <a href="#">Accessibility</a> · <a href="#">Terms</a></span>
   </div>
 </footer>
+<script src="site.js"></script>
 </body>
 </html>
