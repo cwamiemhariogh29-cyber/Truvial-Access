@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: cwamiemhariogh29-cyber/Truvial-Access   # change this
+  repo: cwamiemhariogh29-cyber/Truvial_Access
   branch: main
 media_folder: images
 public_folder: /images
@@ -9,13 +9,58 @@ collections:
     label: Site settings
     files:
       - name: site
-        label: Homepage text and rates
+        label: All website text and rates
         file: content/site.json
         fields:
-          - { name: brand, label: Brand name, widget: string }
-          - { name: hero_title, label: Headline, widget: string }
-          - { name: hero_text, label: Intro text, widget: text }
-          - { name: savings_apy, label: Savings APY, widget: string }
-          - { name: checking_fee, label: Checking monthly fee, widget: string }
-          - { name: loan_apr, label: Loan starting APR, widget: string }
-          
+          - { name: brand, label: "Brand name (all pages)", widget: string }
+          - { name: hero_title, label: "Home: Headline", widget: string }
+          - { name: hero_text, label: "Home: Intro text", widget: text }
+          - { name: hero_btn1, label: "Home: Main button", widget: string }
+          - { name: hero_btn2, label: "Home: Second button", widget: string }
+          - { name: savings_apy, label: "Home: Savings APY", widget: string }
+          - { name: apy_caption, label: "Home: APY caption", widget: text }
+          - { name: strip_1, label: "Home: Strip item 1", widget: string }
+          - { name: strip_2, label: "Home: Strip item 2", widget: string }
+          - { name: strip_3, label: "Home: Strip item 3", widget: string }
+          - { name: strip_4, label: "Home: Strip item 4", widget: string }
+          - { name: products_title, label: "Home: Accounts title", widget: string }
+          - { name: products_text, label: "Home: Accounts intro", widget: text }
+          - { name: card1_tag, label: "Home: Card 1 tag", widget: string }
+          - { name: card1_title, label: "Home: Card 1 title", widget: string }
+          - { name: card1_text, label: "Home: Card 1 text", widget: text }
+          - { name: card1_label, label: "Home: Card 1 rate label", widget: string }
+          - { name: checking_fee, label: "Home: Card 1 rate", widget: string }
+          - { name: card2_tag, label: "Home: Card 2 tag", widget: string }
+          - { name: card2_title, label: "Home: Card 2 title", widget: string }
+          - { name: card2_text, label: "Home: Card 2 text", widget: text }
+          - { name: card2_label, label: "Home: Card 2 rate label", widget: string }
+          - { name: card3_tag, label: "Home: Card 3 tag", widget: string }
+          - { name: card3_title, label: "Home: Card 3 title", widget: string }
+          - { name: card3_text, label: "Home: Card 3 text", widget: text }
+          - { name: card3_label, label: "Home: Card 3 rate label", widget: string }
+          - { name: loan_apr, label: "Home: Card 3 rate", widget: string }
+          - { name: trust_title, label: "Home: Security title", widget: string }
+          - { name: trust1_title, label: "Home: Security 1 title", widget: string }
+          - { name: trust1_text, label: "Home: Security 1 text", widget: text }
+          - { name: trust2_title, label: "Home: Security 2 title", widget: string }
+          - { name: trust2_text, label: "Home: Security 2 text", widget: text }
+          - { name: trust3_title, label: "Home: Security 3 title", widget: string }
+          - { name: trust3_text, label: "Home: Security 3 text", widget: text }
+          - { name: trust4_title, label: "Home: Security 4 title", widget: string }
+          - { name: trust4_text, label: "Home: Security 4 text", widget: text }
+          - { name: cta_title, label: "Home: Bottom banner title", widget: string }
+          - { name: cta_btn, label: "Home: Bottom banner button", widget: string }
+          - { name: loc_intro, label: "Locations: Page intro", widget: string }
+          - { name: loc1_name, label: "Locations: Branch 1 name", widget: string }
+          - { name: loc1_info, label: "Locations: Branch 1 details", widget: string }
+          - { name: loc2_name, label: "Locations: Branch 2 name", widget: string }
+          - { name: loc2_info, label: "Locations: Branch 2 details", widget: string }
+          - { name: atm_text, label: "Locations: ATM text", widget: string }
+          - { name: support_intro, label: "Support: Page intro", widget: string }
+          - { name: support_phone, label: "Support: Support phone", widget: string }
+          - { name: fraud_text, label: "Support: Fraud line text", widget: string }
+          - { name: biz_intro, label: "Business: Page intro", widget: string }
+          - { name: biz1_text, label: "Business: Checking text", widget: text }
+          - { name: biz2_text, label: "Business: Savings text", widget: text }
+          - { name: biz3_text, label: "Business: Loans text", widget: text }
+          - { name: footer_note, label: "Footer note (all pages)", widget: string }
